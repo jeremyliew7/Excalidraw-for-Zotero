@@ -1,42 +1,99 @@
-# Excalidraw for Zotero
+<h1 align="center"><img src="docs/icon.png" width="34" height="34" alt=""> Excalidraw for Zotero</h1>
 
-[Download the plugin](https://github.com/jeremyliew7/Excalidraw-for-Zotero/releases/latest)  |  [简体中文](README.zh-CN.md)
+<p align="center">Draw beside a PDF. Drag in a figure. Jump from your sketch back to the exact annotation.</p>
 
-Read a paper and draw next to it. Turn a highlight or a figure into an editable canvas, then jump from the drawing back to the exact passage.
+<p align="center">
+  <strong><a href="https://github.com/jeremyliew7/Excalidraw-for-Zotero/releases/download/v0.7.2/Excalidraw-for-Zotero-0.7.2.xpi">Download v0.7.2</a></strong>
+  | <a href="https://github.com/jeremyliew7/Excalidraw-for-Zotero/releases/download/v0.7.2/Transformer.excalidraw">Editable example</a>
+  | <a href="README.zh-CN.md">中文</a>
+</p>
 
-![An Excalidraw canvas and its source passage side by side in Zotero](docs/reading.png)
+![Zotero showing Attention Is All You Need beside a hand-drawn diagram of how a Transformer translates the next word](docs/reading.png)
 
-## Install and update
+## Try it with a paper
 
-1. Download the **.xpi** file from the [latest release](https://github.com/jeremyliew7/Excalidraw-for-Zotero/releases/latest). Leave the file intact.
-2. Open **Tools → Plugins** in Zotero 10. Click the gear and choose **Install Plugin From File…**.
-3. Select the downloaded file and confirm the installation.
+1. **Install the plugin.** In Zotero 10.0.x, open **Tools → Plugins**. Click the gear, choose **Install Plugin From File…** and select the [XPI](https://github.com/jeremyliew7/Excalidraw-for-Zotero/releases/download/v0.7.2/Excalidraw-for-Zotero-0.7.2.xpi).
+2. **Open a PDF.** Click the purple Excalidraw icon in the reader toolbar. A canvas opens beside the page. Double-click to write, or use the pen to sketch. Click the icon again to hide the canvas.
+3. **Bring in a highlight.** Click the books icon with the annotation count. Drag a highlight or an area annotation onto the canvas. Select it and choose **Sources → Open source** to return to the passage.
 
-The plugin targets Zotero 10.0.x. The Windows build has been tested on Zotero 10.0.10. Other platforms are unverified.
+**Try the diagram above.** Download the [Transformer canvas](https://github.com/jeremyliew7/Excalidraw-for-Zotero/releases/download/v0.7.2/Transformer.excalidraw), drag it onto a library item, then double-click the attachment. Try changing “The cat sleeps” to another sentence. All 21 labels are editable. The file includes the illustration but omits the paper and library links. Add a highlight from your own PDF to try the jump back.
 
-**Coming from a local preview through 0.7.0?** Save and close your drawings, disable the earlier plugin in Zotero, then install this release once. The public version has a new plugin ID. Keep your drawings and profile in place. The public version can read your existing attachments and local version history.
+## Keep the formula and your explanation together
 
-Future releases use Zotero’s built-in updater. Choose **Check for Updates** in the plugin manager or leave automatic updates enabled. Zotero must be able to reach GitHub Releases. The [update manifest](https://github.com/jeremyliew7/Excalidraw-for-Zotero/releases/latest/download/updates.json) is for Zotero. Only the XPI needs to be installed.
+Here, the boxed equation on page 4 becomes an image on the canvas. Its comment comes along as editable text. Write one question for each of Q, K and V to explain what the equation does.
 
-## Start with a PDF
+![Equation 1 in the PDF, the same equation on an Excalidraw canvas, and the annotation list with its image preview](docs/materials.png)
 
-- **Open a canvas.** Click the Excalidraw icon in the PDF toolbar. The drawing opens alongside the paper. Click again to hide it. Zotero remembers the last canvas used with that PDF.
-- **Collect evidence.** Click the books icon to browse annotations from the active PDF. Search excerpts, comments and tags. Click an entry to see the original, use **+** to place a copy, or drag it into position. Browsing leaves the canvas untouched.
-- **Compare papers.** Switch PDF tabs while keeping the same drawing open. The annotation list follows the active PDF. Select a linked object to return to its source.
-- **Draw and write.** Double-click an empty area to type in the default handwriting style. Use the Excalidraw text tool to change fonts. Imported excerpts, comments and titles follow the current text font.
+**Materials** follows the active PDF. Search excerpts, comments or tags. Use **+** to place a copy, or the target icon to find one already on your canvas. Hold **Shift** while dragging to place another copy. Later edits in Zotero refresh the list and leave your drawing intact.
 
-## Float over the page
+## Give the page its full width
 
-![Adjusting the idle transparency of a floating canvas](docs/floating.png)
+Choose **Float canvas** and drag the top grip to move it. Use the half-shaded circle to adjust idle transparency from 0% to 90% (default 70%). The canvas fades when you pause and comes back when you return.
 
-Select **Float canvas** to restore the full PDF width. Drag the top grip to move and the lower corner to resize. The half-shaded circle controls idle transparency from 0% to 90%, with 70% as the default. The pointer button lets clicks pass through to the PDF. Dock the drawing again without resetting undo history.
+![A floating canvas fading to reveal the multi-head attention diagram underneath, then returning to full opacity](docs/floating.gif)
 
-The panel floats inside the PDF reader in Zotero’s main window. For a separate window, use the canvas menu. To draw without a PDF, use the Excalidraw button next to **New Note** in the library.
+Use **Click through to the PDF** to select text beneath the canvas. Drag the corner to resize, or dock it again and keep your undo history. [View the still image](docs/floating.png)
 
-## Saving and sharing
+## Find your way back, in either direction
 
-Your drawing saves as a standard `.excalidraw` attachment. Use the clock to preview a previous version or restore a copy. Local history and recovery drafts stay in this Zotero profile. Back up the profile as well as the library if you need those versions.
+<table>
+<tr>
+<td width="63%" valign="top">
+<strong>From a sketch to the paper</strong>
+<p>Select a linked object to see the paper, page and your notes. Choose <strong>Open source</strong> to jump straight to the annotation.</p>
+<img src="docs/origin.png" alt="Source panel for the equation with a page number and a personal note">
+</td>
+<td width="37%" valign="top">
+<strong>From a paper to your sketches</strong>
+<p>Click a thumbnail in the item pane to reopen a linked canvas.</p>
+<img src="docs/backlinks.png" alt="Two different canvases linked to one Zotero item, each with a thumbnail">
+</td>
+</tr>
+</table>
 
-Sharing the file shares its embedded images, excerpts, comments and reference metadata. Links may stop working in another library. The bundled editor and fonts work offline. The optional local MCP connection is off on new installations.
+**Comparing papers?** Select 2–50 items or PDFs, right-click and choose **Create canvas from selected items…**. Group the methods you want to compare. Select a paper on the canvas before opening split view to read its PDF. The same drawing can stay open as you switch papers.
 
-This is an independent integration. [Excalidraw](https://excalidraw.com/) and [Zotero](https://www.zotero.org/) are separate projects. This repository distributes the installer, update manifest and user guides. Third-party notices are included in the installer.
+## Turn a sketch into a note, or revisit an earlier draft
+
+<table>
+<tr>
+<td width="63%" valign="top">
+<strong>Write in Zotero</strong>
+<p>In the canvas menu, choose <strong>Canvas to note…</strong> or select part of the drawing first. Include the image, editable text and citations you need.</p>
+<img src="docs/note.png" alt="A Zotero note preview with the Transformer sketch and options for text and citations">
+</td>
+<td width="37%" valign="top">
+<strong>Keep a version</strong>
+<p>Open the clock to preview, restore or save a copy of an earlier drawing.</p>
+<img src="docs/history.png" alt="Local history with a preview and buttons to restore or save a copy">
+</td>
+</tr>
+</table>
+
+<details>
+<summary><strong>Where do drawings and recovery drafts live?</strong></summary>
+
+Drawings autosave as standard `.excalidraw` attachments. Use the button next to **New Note** in your library to start without a PDF. Open a drawing in a tab or move it to a separate window.
+
+Local history keeps up to 20 versions per canvas in your Zotero profile. If unsaved changes are found after an interruption, preview the draft before deciding whether to restore it. Back up the profile as well as the library to keep local history.
+
+The editor and handwriting fonts (Excalifont and Xiaolai) work offline. The optional local MCP connection is off on fresh installs. A shared canvas may contain embedded images, text, comments and source metadata. Links depend on access to the original Zotero library.
+
+</details>
+
+<details>
+<summary><strong>Compatibility, updates and older previews</strong></summary>
+
+Designed for Zotero 10.0.x. Tested on Windows with Zotero 10.0.10. Other platforms are unverified.
+
+Starting with 0.7.1, use **Check for Updates** in the plugin manager, or keep automatic updates enabled. Zotero needs access to [GitHub Releases](https://github.com/jeremyliew7/Excalidraw-for-Zotero/releases/latest). The [update manifest](https://github.com/jeremyliew7/Excalidraw-for-Zotero/releases/latest/download/updates.json) is read automatically.
+
+For a local preview through 0.7.0, save and close drawings, disable the preview plugin, then install the public XPI once. The plugin ID changed. Keep your existing attachments and profile.
+
+</details>
+
+---
+
+These Zotero screenshots show [*Attention Is All You Need*](https://arxiv.org/abs/1706.03762) by Vaswani et al. (2017), including Figure 2 and Equation 1. The translation sketch is a simplified teaching example made for this guide.
+
+An independent integration of [Excalidraw](https://excalidraw.com/) and [Zotero](https://www.zotero.org/). The Excalidraw icon belongs to the Excalidraw project. Third-party notices are included in the installer.
