@@ -86,7 +86,9 @@ The editor and handwriting fonts (Excalifont and Xiaolai) work offline. The opti
 
 Designed for Zotero 10.0.x. Tested on Windows with Zotero 10.0.10. Other platforms are unverified.
 
-Starting with 0.7.1, use **Check for Updates** in the plugin manager, or keep automatic updates enabled. Zotero needs access to [GitHub Releases](https://github.com/jeremyliew7/Excalidraw-for-Zotero/releases/latest). The [update manifest](https://github.com/jeremyliew7/Excalidraw-for-Zotero/releases/latest/download/updates.json) is read automatically.
+If you have 0.7.1 or later, open **Tools → Plugins → gear → Check for Updates**. Zotero checks all eligible plugins. With **Update Plugins Automatically** enabled and the plugin set to **Default**, the new version installs during this check. To update only this plugin, install the newer XPI from the same menu.
+
+Zotero needs access to [GitHub Releases](https://github.com/jeremyliew7/Excalidraw-for-Zotero/releases/latest). The [update manifest](https://github.com/jeremyliew7/Excalidraw-for-Zotero/releases/latest/download/updates.json) is read automatically.
 
 For a local preview through 0.7.0, save and close drawings, disable the preview plugin, then install the public XPI once. The plugin ID changed. Keep your existing attachments and profile.
 

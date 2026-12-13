@@ -86,7 +86,9 @@
 
 适用于 Zotero 10.0.x。已在 Windows 的 Zotero 10.0.10 上验证，其他平台尚未实测。
 
-从 0.7.1 起，在插件管理器中选择“检查更新”，或保持自动更新开启即可。更新需要能访问 [GitHub Releases](https://github.com/jeremyliew7/Excalidraw-for-Zotero/releases/latest)。Zotero 会自动读取[更新清单](https://github.com/jeremyliew7/Excalidraw-for-Zotero/releases/latest/download/updates.json)。
+已安装 0.7.1 或更新版本时，打开 **工具 → 插件**，点右上角齿轮，选择 **Check for Updates**（检查更新）。Zotero 会检查所有支持更新的插件。勾选 **Update Plugins Automatically** 且插件使用默认设置时，发现新版就会自动安装。只想升级这个插件时，也可以在同一菜单选择 **Install Plugin From File…**，安装新版 XPI。
+
+更新需要能访问 [GitHub Releases](https://github.com/jeremyliew7/Excalidraw-for-Zotero/releases/latest)。Zotero 会自动读取[更新清单](https://github.com/jeremyliew7/Excalidraw-for-Zotero/releases/latest/download/updates.json)。
 
 如果以前安装过 0.7.0 或更早的本地预览版，请先保存并关闭画布，停用旧插件，再手动安装一次公开版。公开版更换了插件 ID。保留原有附件和 Zotero 配置目录即可。
 
