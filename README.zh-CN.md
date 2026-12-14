@@ -3,8 +3,8 @@
 <p align="center">在 PDF 旁画出自己的理解。拖入一张截图，回看时从图上跳回原文。</p>
 
 <p align="center">
-  <strong><a href="https://github.com/jeremyliew7/Excalidraw-for-Zotero/releases/download/v0.7.2/Excalidraw-for-Zotero-0.7.2.xpi">下载 v0.7.2</a></strong>
-  | <a href="https://github.com/jeremyliew7/Excalidraw-for-Zotero/releases/download/v0.7.2/Transformer.zh-CN.excalidraw">可编辑示例</a>
+  <strong><a href="https://github.com/jeremyliew7/Excalidraw-for-Zotero/releases/download/v0.7.3/Excalidraw-for-Zotero-0.7.3.xpi">下载 v0.7.3</a></strong>
+  | <a href="https://github.com/jeremyliew7/Excalidraw-for-Zotero/releases/download/v0.7.3/Transformer.zh-CN.excalidraw">可编辑示例</a>
   | <a href="README.md">English</a>
 </p>
 
@@ -12,11 +12,11 @@
 
 ## 拿一篇论文试试
 
-1. **安装插件**　在 Zotero 10.0.x 中打开 **工具 → 插件**，点齿轮，选择“从文件安装插件”，选中下载的 [XPI 文件](https://github.com/jeremyliew7/Excalidraw-for-Zotero/releases/download/v0.7.2/Excalidraw-for-Zotero-0.7.2.xpi)。
-2. **边读边画**　在 PDF 顶部点紫色的 Excalidraw 图标。双击右侧画布的空白处写字，或用画笔连出思路。再点一次图标就能收起画布。
+1. **安装插件**　在 Zotero 10.0.x 中打开 **工具 → 插件**，点齿轮，选择“从文件安装插件”，选中下载的 [XPI 文件](https://github.com/jeremyliew7/Excalidraw-for-Zotero/releases/download/v0.7.3/Excalidraw-for-Zotero-0.7.3.xpi)。
+2. **边读边画**　在 PDF 顶部点紫色的 Excalidraw 图标。双击右侧画布的空白处写字，或用画笔连出思路。**按住右键拖动** 即可平移画布，单击右键仍能打开菜单。再点一次图标就能收起画布。
 3. **试一次回跳**　点带数字的书本图标，把一条高亮或区域截图拖进画布。选中它，点 **来源与理解 → 打开原文**，回到对应的批注。
 
-**想直接改上面这张图？** 下载 [Transformer 中文示例](https://github.com/jeremyliew7/Excalidraw-for-Zotero/releases/download/v0.7.2/Transformer.zh-CN.excalidraw)，拖到 Zotero 的文献条目上，再双击附件。图中 21 处文字都能改，可以先给小猫换个例句。示例内嵌插图，未附论文 PDF 和原文链接。拖入自己文献库里的批注就能体验回跳。
+**想直接改上面这张图？** 下载 [Transformer 中文示例](https://github.com/jeremyliew7/Excalidraw-for-Zotero/releases/download/v0.7.3/Transformer.zh-CN.excalidraw)，拖到 Zotero 的文献条目上，再双击附件。图中 21 处文字都能改，可以先给小猫换个例句。示例内嵌插图，未附论文 PDF 和原文链接。拖入自己文献库里的批注就能体验回跳。
 
 ## 把公式和自己的理解放在一起
 

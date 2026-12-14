@@ -3,8 +3,8 @@
 <p align="center">Draw beside a PDF. Drag in a figure. Jump from your sketch back to the exact annotation.</p>
 
 <p align="center">
-  <strong><a href="https://github.com/jeremyliew7/Excalidraw-for-Zotero/releases/download/v0.7.2/Excalidraw-for-Zotero-0.7.2.xpi">Download v0.7.2</a></strong>
-  | <a href="https://github.com/jeremyliew7/Excalidraw-for-Zotero/releases/download/v0.7.2/Transformer.excalidraw">Editable example</a>
+  <strong><a href="https://github.com/jeremyliew7/Excalidraw-for-Zotero/releases/download/v0.7.3/Excalidraw-for-Zotero-0.7.3.xpi">Download v0.7.3</a></strong>
+  | <a href="https://github.com/jeremyliew7/Excalidraw-for-Zotero/releases/download/v0.7.3/Transformer.excalidraw">Editable example</a>
   | <a href="README.zh-CN.md">中文</a>
 </p>
 
@@ -12,11 +12,11 @@
 
 ## Try it with a paper
 
-1. **Install the plugin.** In Zotero 10.0.x, open **Tools → Plugins**. Click the gear, choose **Install Plugin From File…** and select the [XPI](https://github.com/jeremyliew7/Excalidraw-for-Zotero/releases/download/v0.7.2/Excalidraw-for-Zotero-0.7.2.xpi).
-2. **Open a PDF.** Click the purple Excalidraw icon in the reader toolbar. A canvas opens beside the page. Double-click to write, or use the pen to sketch. Click the icon again to hide the canvas.
+1. **Install the plugin.** In Zotero 10.0.x, open **Tools → Plugins**. Click the gear, choose **Install Plugin From File…** and select the [XPI](https://github.com/jeremyliew7/Excalidraw-for-Zotero/releases/download/v0.7.3/Excalidraw-for-Zotero-0.7.3.xpi).
+2. **Open a PDF.** Click the purple Excalidraw icon in the reader toolbar. A canvas opens beside the page. Double-click to write, or use the pen to sketch. **Right-drag to pan** without switching tools. Right-click to open the menu. Click the icon again to hide the canvas.
 3. **Bring in a highlight.** Click the books icon with the annotation count. Drag a highlight or an area annotation onto the canvas. Select it and choose **Sources → Open source** to return to the passage.
 
-**Try the diagram above.** Download the [Transformer canvas](https://github.com/jeremyliew7/Excalidraw-for-Zotero/releases/download/v0.7.2/Transformer.excalidraw), drag it onto a library item, then double-click the attachment. Try changing “The cat sleeps” to another sentence. All 21 labels are editable. The file includes the illustration but omits the paper and library links. Add a highlight from your own PDF to try the jump back.
+**Try the diagram above.** Download the [Transformer canvas](https://github.com/jeremyliew7/Excalidraw-for-Zotero/releases/download/v0.7.3/Transformer.excalidraw), drag it onto a library item, then double-click the attachment. Try changing “The cat sleeps” to another sentence. All 21 labels are editable. The file includes the illustration but omits the paper and library links. Add a highlight from your own PDF to try the jump back.
 
 ## Keep the formula and your explanation together
 
